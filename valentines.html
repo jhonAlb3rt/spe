@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Valentine’s Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INTRO SECTION -->
+  <section class="intro" id="intro">
+    <img src="cf94c179-e809-44aa-b188-139a386b1cc7.jpg" alt="Valentine Intro" class="intro-img">
+    <h1>Happy Valentine’s Day pulchritudinous ❤️</h1>
+    <p>A Chapter That could have been.</p>
+    <button onclick="askPassword()">Click for a Surprise 💌</button>
+  </section>
+
+  <!-- SURPRISE SECTION -->
+  <section class="surprise" id="surprise">
+    <h2>"Held in prayer, let in peace"</h2>
+    <img src="image1.jpg" alt="Surprise Image" class="surprise-img">
+
+    <p id="typingText"></p>
+
+    <button class="love-btn" onclick="revealUpload()">
+      click if you like → 
+    </button>
+
+    <!-- Hidden Upload Button -->
+    <button id="uploadBtn" class="love-btn hidden">
+      upload photos 💕📸
+    </button>
+
+    <input type="file" id="photoInput" accept="image/*" hidden>
+
+    <img id="photoPreview" class="uploaded-img hidden">
+<button class="love-btn" onclick="showSecret()">
+  Reveal Secret Message 🔐
+</button>
+
+<!-- Secret Message -->
+<div id="secretMessage" class="secret hidden">
+  🌙 No matter what happens in life, you are special and appreciated.
+
+You deserve softness, genuine happiness, and someone who truly understands you.
+
+And I hope one day, I can be that person for you. ❤️💌
+</div>
+  </section>
+
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
